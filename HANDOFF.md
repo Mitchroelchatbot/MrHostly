@@ -98,7 +98,16 @@ mrhostly.netlify.app en mrhostly.nl. Eigenaar en gezicht: **Mitch**.
 - Onder beide uitslagen staat een optioneel formulier "Stuur me de uitslag" (Formspree,
   uitslag in verborgen velden). Formspree mailt de bezoeker níét automatisch: Mitch stuurt
   de uitslag zelf (of zet een autoresponder aan bij Formspree).
-- Er is **geen analytics** op de site; voeg geen trackingdienst toe zonder te vragen.
+- Er is **geen analytics** in de tools zelf; voeg geen extra trackingdienst toe zonder te vragen.
+
+## Analytics en cookies (sinds 2 december 2026)
+- Google Analytics 4, metings-ID `G-RE46EGZ878` (property "mrhostly.nl", web-stream "website").
+- `js/consent.js` staat onderaan elke pagina (`/js/consent.js`, absoluut pad). Het toont een
+  cookiebanner en laadt Google Analytics **pas na "Accepteren"**. Keuze in localStorage
+  (`mh-consent`). Weigeren is even makkelijk als accepteren (AVG). Stijl zit in het script zelf.
+- Elk element met `data-cookie-settings` opent de banner opnieuw (footer: "Cookie-instellingen").
+- `/privacy` (`privacy.html`) is de privacyverklaring; link staat in de footer-kolom Contact.
+  Nieuwe pagina's: script-tag, footerlinks en eventueel een redirect meenemen.
 
 ## Testen (handig in de cloudomgeving)
 - Lokaal serveren: `python3 -m http.server 4430 --bind 127.0.0.1` in de repo; stoppen met
