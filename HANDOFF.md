@@ -125,6 +125,17 @@ mrhostly.netlify.app en mrhostly.nl. Eigenaar en gezicht: **Mitch**.
 - `/privacy` (`privacy.html`) is de privacyverklaring; link staat in de footer-kolom Contact.
   Nieuwe pagina's: script-tag, footerlinks en eventueel een redirect meenemen.
 
+## SEO & GEO (sinds 2 december 2026)
+- **Hosting**: de productie-deploys op GitHub komen van **Vercel** (`vercel[bot]`, deploy vanaf `main`),
+  de 404-melding van de live site is ook die van Vercel. `vercel.json` (`cleanUrls`) is dus wél actief;
+  de redirects in `netlify.toml` werken daar niet. mrhostly.nl stuurt door naar **www.mrhostly.nl**.
+- Alle canonical-, og:url- en schema-URL's gebruiken daarom `https://www.mrhostly.nl`. Nieuwe pagina's ook.
+- `robots.txt` (AI-crawlers expliciet toegestaan, `/intake/` en `/template` uitgesloten), `sitemap.xml`,
+  `llms.txt` (samenvatting voor AI-assistenten) en `404.html` staan in de root.
+- Schema: homepage `@graph` met LocalBusiness (`@id` `/#organisatie`), WebSite en FAQPage (uit de FAQ-HTML;
+  wijzig je de FAQ, pas dan ook het schema aan). Service-schema op de drie dienstpagina's, AboutPage + Person
+  op Over ons, BlogPosting op elk artikel. Prijzen in schema en `llms.txt` gelijk houden met de pagina's.
+
 ## Testen (handig in de cloudomgeving)
 - Lokaal serveren: `python3 -m http.server 4430 --bind 127.0.0.1` in de repo; stoppen met
   `pkill -f "http[.]server 44"` (dit patroon, anders sluit je je eigen shell af).
@@ -140,7 +151,7 @@ mrhostly.netlify.app en mrhostly.nl. Eigenaar en gezicht: **Mitch**.
 2. **Hero-foto**: Mitch stuurde ooit een nieuwe hero-foto die niet als bestand aankwam; opnieuw vragen.
 3. **VakTechLink**-blok linkt naar `https://www.vaktechlink.nl` (adres uit de Drive-bestanden,
    niet live gecontroleerd). Laten bevestigen dat dat klopt.
-4. Geen `sitemap.xml` en `robots.txt`; aangeboden, nog geen antwoord.
+4. ~~Geen `sitemap.xml` en `robots.txt`~~: toegevoegd (zie SEO & GEO). Voeg nieuwe pagina's/blogs toe aan `sitemap.xml` en `llms.txt`.
 5. `/template` is publiek bereikbaar; eventueel verwijderen of afschermen.
 6. **Google Search Console** is nog niet ingesteld (zoekwoorden, vertoningen, klikken in Google).
    Gratis; verifiëren via een TXT-record bij de domeinbeheerder of een meta-tag op de homepage.
