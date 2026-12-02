@@ -1,7 +1,21 @@
 # Mr Hostly — Handoff voor een nieuwe Claude Code-sessie
 
-> Lees dit eerst. Bijgewerkt op 9 november 2026, na commit `4de03d9`.
-> Dit bestand vervangt de oude handoff (die ging nog over Vercel, oude kleuren en oude fonts).
+> Lees dit eerst. Bijgewerkt op 2 december 2026, na commit `593b0cc`
+> (Google Analytics met cookiebanner en privacypagina).
+
+## Overstap naar het zakelijke Claude-account
+Mitch verhuist het werk naar zijn zakelijke Claude-account. De code staat op GitHub, dus er gaat
+niets verloren. Wat in het nieuwe account opnieuw gekoppeld moet worden:
+1. **GitHub**: het zakelijke account moet toegang hebben tot de repo `Mitchroelchatbot/MrHostly`
+   (claude.ai → Settings → Connectors → GitHub, of de GitHub-app op de repo installeren).
+   Start daarna een Claude Code-sessie op die repo.
+2. **Google Drive-connector**: bronbestanden (logo's, blogteksten, Instagram-beelden, tools)
+   staan in de Drive van Mitch. Koppel dezelfde Drive opnieuw.
+3. **Netlify-connector**: alleen nodig om deploys te controleren. Netlify zelf blijft gewoon
+   automatisch deployen vanaf `main`; daar verandert niets aan.
+4. Formspree, Google Analytics, Instagram en het domein hangen niet aan Claude en blijven werken.
+5. Eerste opdracht in de nieuwe sessie: *"Lees HANDOFF.md en werk verder op branch
+   `claude/amazing-mendel-gGYDm`."*
 
 ## In één alinea
 Mr Hostly (Eindhoven) is een digitale technologiepartner voor **horeca & leisure**:
@@ -21,6 +35,8 @@ mrhostly.netlify.app en mrhostly.nl. Eigenaar en gezicht: **Mitch**.
     && git merge --ff-only claude/amazing-mendel-gGYDm && git push origin main
   git checkout claude/amazing-mendel-gGYDm
   ```
+- **Haal altijd eerst de laatste stand op** (`git pull --ff-only`): er hebben meerdere sessies
+  tegelijk op deze branch gewerkt (intake, btw, analytics kwamen uit andere gesprekken).
 - **Vraag bij twijfel eerst of iets live mag.** Bij de tools-opdracht gold expliciet:
   "commit en deploy niet zonder het eerst te vragen". Daarna zei Mitch steeds
   "commit en zet live".
@@ -126,7 +142,9 @@ mrhostly.netlify.app en mrhostly.nl. Eigenaar en gezicht: **Mitch**.
    niet live gecontroleerd). Laten bevestigen dat dat klopt.
 4. Geen `sitemap.xml` en `robots.txt`; aangeboden, nog geen antwoord.
 5. `/template` is publiek bereikbaar; eventueel verwijderen of afschermen.
-6. Tip voor Mitch: in Google Search Console `https://mrhostly.nl/` laten herindexeren
+6. **Google Search Console** is nog niet ingesteld (zoekwoorden, vertoningen, klikken in Google).
+   Gratis; verifiëren via een TXT-record bij de domeinbeheerder of een meta-tag op de homepage.
+7. Tip voor Mitch: in Google Search Console `https://mrhostly.nl/` laten herindexeren
    (oude titels en wereldbol-icoon staan nog in Google).
-7. Deze `HANDOFF.md` wordt door Netlify mee gepubliceerd (publish = repo-root). Zet er dus
+8. Deze `HANDOFF.md` wordt door Netlify mee gepubliceerd (publish = repo-root). Zet er dus
    geen gevoelige gegevens in.
