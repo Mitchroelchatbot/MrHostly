@@ -1,0 +1,25 @@
+# robots.txt voor www.mrhostly.nl
+# Zoekmachines én AI-assistenten zijn welkom: we willen gevonden en geciteerd worden.
+
+User-agent: *
+Allow: /
+Disallow: /intake/
+Disallow: /template
+
+# AI-zoekmachines en -assistenten (expliciet toegestaan)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+Allow: /
+Disallow: /intake/
+Disallow: /template
+
+Sitemap: https://www.mrhostly.nl/sitemap.xml

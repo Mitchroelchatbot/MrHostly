@@ -1,0 +1,44 @@
+# Mr Hostly
+
+> Mr Hostly is een digitale technologiepartner voor horeca en leisure (restaurants, cafés, padelclubs en andere uitjes), gevestigd in Eindhoven en actief in heel Nederland. Mr Hostly bouwt websites, AI-chatbots, reserverings- en bestelpagina's, automatiseringen en maatwerksoftware. Opgericht door Mitch: zes jaar bedrijfsleider in de horeca en nu mede-eigenaar van een horecazaak.
+
+## Kerngegevens
+
+- Naam: Mr Hostly
+- Plaats: Eindhoven, Nederland (werkt voor heel Nederland)
+- Doelgroep: horeca- en leisure-ondernemers
+- Contact: info@mrhostly.nl, WhatsApp +31 6 41806311 (alleen WhatsApp), kennismaking plannen via https://www.mrhostly.nl/contact
+- KvK: 42068995
+- Instagram: https://www.instagram.com/mr.hostly/
+
+## Diensten en prijzen (excl. btw)
+
+- [Online aanwezigheid, SEO & GEO](https://www.mrhostly.nl/online-aanwezigheid): websites, landingspagina's, bestel- en reserveringspagina's die vindbaar zijn in Google en in AI-zoekmachines. Website Simpel €695 eenmalig + €50/mnd, live binnen 10 werkdagen na complete aanlevering. Website Maatwerk vanaf €1.295 + €50/mnd. Het maandbedrag dekt hosting, updates, beveiliging, zelfbeheer en aanpassingen tot 1 uur per maand.
+- [AI & automatisering](https://www.mrhostly.nl/ai-automatisering): AI-chatbots getraind op menukaart en huisregels (vanaf €399 + €49/mnd), FAQ-bot (€149 eenmalig), automatische social-media content, automatische antwoorden, workflows en koppelingen. De chatbot kan ook op een bestaande website.
+- [Maatwerk](https://www.mrhostly.nl/maatwerk): online ordering zonder commissie, reserveringssystemen, cadeaubonnen en vouchers, koppelingen tussen kassa, reserveringen en administratie, dashboards en AI op maat. Altijd met een vaste prijs vooraf.
+- Koppelt bestaande systemen zoals Zenchef, Playtomic en Meet & Play.
+- Contractduur 12 maanden, daarna maandelijks opzegbaar. Extra werk €55/uur, altijd vooraf afgesproken.
+
+## Over
+
+- [Over ons](https://www.mrhostly.nl/over-ons): het verhaal van Mitch en waarom Mr Hostly zich richt op horeca en leisure.
+- [Contact](https://www.mrhostly.nl/contact): gratis, vrijblijvende kennismaking.
+
+## Gratis tools
+
+- [No-show calculator](https://www.mrhostly.nl/tools/noshow-calculator/): reken uit wat no-shows een restaurant per jaar kosten.
+- [AI Label Checker](https://www.mrhostly.nl/tools/ai-label-checker/): check vooraf of Meta een AI-label op een Instagram- of Facebook-post zet. Er wordt niets geüpload.
+
+## Blog
+
+- [Trage website: zo veel gasten haken af voordat ze je kaart zien](https://www.mrhostly.nl/blog-trage-website): 53% van de mobiele bezoeken wordt afgebroken als een pagina langer dan 3 seconden laadt. Waarom horecasites traag zijn en hoe je het test en oplost.
+- [Engelstalige gasten in Eindhoven: waarom je website Engels moet spreken](https://www.mrhostly.nl/blog-engelstalige-gasten-eindhoven): 11,1% van Zuidoost-Brabant heeft een buitenlandse nationaliteit, en Nederland trok in 2025 22,3 miljoen buitenlandse gasten. Waarom een Engelse horecasite loont.
+- [Allergeneninformatie online: wat moet je als horeca en wat helpt](https://www.mrhostly.nl/blog-allergenen-online): Horeca moet gasten informeren over 14 allergenen, ook bij online verkoop. Zo zet je allergeneninformatie op je website en laat je een chatbot vragen afvangen.
+- [Cadeaubonnen online verkopen voor je horecazaak — begin vóór december](https://www.mrhostly.nl/blog-cadeaubonnen-online): De Nederlandse cadeaukaartenmarkt is zo'n €1,9 miljard per jaar. Waarom je cadeaubonnen en arrangementen online moet verkopen, en waar je op let.
+- [Goede reviews, maar geen online reserveren? Dan mis je gasten](https://www.mrhostly.nl/blog-reviews-online-reserveren): 54% van de restaurantgasten kiest op reviewscore, 72,6% laat zich afschrikken zonder online reserveren. Zo maak je van een goede review een boeking.
+- [WhatsApp voor je horecazaak: naast de telefoon, niet in plaats van](https://www.mrhostly.nl/blog-whatsapp-horeca): WhatsApp heeft 12,1 miljoen dagelijkse gebruikers in Nederland, lange wachttijd is de grootste ergernis bij klantcontact. Waarom een WhatsApp-knop op je horecasite hoort.
+- [Personeelstekort in de horeca: stop met steeds dezelfde vragen beantwoorden](https://www.mrhostly.nl/blog-personeelstekort-telefoon): De horeca had eind Q2 2026 26.400 openstaande vacatures. Hoe een FAQ-bot of AI-chatbot je team verlost van steeds dezelfde vragen.
+- [Je menukaart als PDF? Waarom gasten afhaken op hun telefoon](https://www.mrhostly.nl/blog-menukaart-pdf): 54,7% van het Nederlandse webverkeer is mobiel. Een menukaart als PDF werkt daar slecht. Waarom een menukaart als webpagina meer gasten oplevert.
+- [Foute openingstijden online kosten je vaste gasten](https://www.mrhostly.nl/blog-foute-openingstijden): 44% stond weleens voor een dichte deur door foute openingstijden online, 73% komt dan niet terug. Zo houd je je horeca-info overal actueel — zonder webbouwer.
+- [Gasten zoeken restaurants via ChatGPT. Sta jij in het antwoord?](https://www.mrhostly.nl/blog-chatgpt-restaurant): 7,2 miljoen Nederlanders gebruiken AI dagelijks. Google toont AI-overzichten in het Nederlands. Zo zorg je dat je horecazaak gevonden wordt in AI-antwoorden.
+- [No-shows in de horeca: wat ze kosten en hoe je ze halveert](https://www.mrhostly.nl/blog-no-shows): No-shows liggen in de horeca gemiddeld tussen 10-15%. Lees wat dat per maand kost en hoe automatische herinneringen no-shows met 30-50% terugdringen.
