@@ -30,6 +30,11 @@
   to = "/maatwerk"
   status = 301
   force = true
+[[redirects]]
+  from = "/ons-werk.html"
+  to = "/ons-werk"
+  status = 301
+  force = true
 
 # Oude dienst-URL's → nieuwe categoriepagina's (behoud van links en SEO)
 [[redirects]]
