@@ -14,12 +14,14 @@
 ## Diensten en prijzen (excl. btw)
 
 - [Online aanwezigheid, SEO & GEO](https://www.mrhostly.nl/online-aanwezigheid): websites, landingspagina's, bestel- en reserveringspagina's die vindbaar zijn in Google en in AI-zoekmachines. Website Simpel €695 eenmalig + €50/mnd, live binnen 10 werkdagen na complete aanlevering. Website Maatwerk vanaf €1.295 + €50/mnd. Het maandbedrag dekt hosting, updates, beveiliging, zelfbeheer en aanpassingen tot 1 uur per maand.
-- [AI & automatisering](https://www.mrhostly.nl/ai-automatisering): AI-chatbots getraind op menukaart en huisregels (vanaf €399 + €49/mnd), FAQ-bot (€149 eenmalig), automatische social-media content, automatische antwoorden, workflows en koppelingen. De chatbot kan ook op een bestaande website.
+- [AI & automatisering](https://www.mrhostly.nl/ai-automatisering): AI-chatbots getraind op menukaart en huisregels (vanaf €399 + €49/mnd), FAQ-bot (€149 eenmalig), automatische social-media content, automatische antwoorden, workflows en koppelingen. De chatbot kan ook op een bestaande website. Inclusief tot 500 gesprekken per maand en hertraining bij een nieuwe kaart; uitbreidingen: WhatsApp-kanaal €250 + €25/mnd, extra taal €99 + €9/mnd.
 - [Maatwerk](https://www.mrhostly.nl/maatwerk): online ordering zonder commissie, reserveringssystemen, cadeaubonnen en vouchers, koppelingen tussen kassa, reserveringen en administratie, dashboards en AI op maat. Altijd met een vaste prijs vooraf.
 - Koppelt bestaande systemen zoals Zenchef, Playtomic en Meet & Play.
 - Contractduur 12 maanden, daarna maandelijks opzegbaar. Extra werk €55/uur, altijd vooraf afgesproken.
 
 ## Over
+
+- Blogartikelen zijn geschreven door Mitch, oprichter van Mr Hostly.
 
 - [Over ons](https://www.mrhostly.nl/over-ons): het verhaal van Mitch en waarom Mr Hostly zich richt op horeca en leisure.
 - [Ons werk](https://www.mrhostly.nl/ons-werk): live projecten, waaronder Café Costa (feestcafé, Eindhoven), Van Duren Indoor Padel Centrum (Son en Breugel) en VakTechLink (bouw, Eindhoven).

@@ -134,7 +134,9 @@ mrhostly.netlify.app en mrhostly.nl. Eigenaar en gezicht: **Mitch**.
   `llms.txt` (samenvatting voor AI-assistenten) en `404.html` staan in de root.
 - Schema: homepage `@graph` met LocalBusiness (`@id` `/#organisatie`), WebSite en FAQPage (uit de FAQ-HTML;
   wijzig je de FAQ, pas dan ook het schema aan). Service-schema op de drie dienstpagina's, AboutPage + Person
-  op Over ons, BlogPosting op elk artikel. Prijzen in schema en `llms.txt` gelijk houden met de pagina's.
+  op Over ons, BlogPosting op elk artikel (auteur: Person Mitch, `@id` `/over-ons#mitch`).
+  De drie dienstpagina's hebben een FAQ-sectie met hetzelfde FAQPage-schema in de head: wijzig je een vraag,
+  pas dan beide aan. BreadcrumbList-schema volgt de zichtbare kruimelpaden. Prijzen in schema en `llms.txt` gelijk houden met de pagina's.
 
 ## Testen (handig in de cloudomgeving)
 - Lokaal serveren: `python3 -m http.server 4430 --bind 127.0.0.1` in de repo; stoppen met
