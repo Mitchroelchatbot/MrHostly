@@ -364,6 +364,8 @@
 .article-hero .page-hero-bg img { filter: blur(14px) saturate(1.15); transform: scale(1.12); }
 .article-meta { margin-top: 22px; font-family: var(--font-display); font-size: 13px; font-weight: 500; color: rgba(255,255,255,0.62); }
 .article-meta .dot { margin: 0 9px; opacity: 0.5; }
+.article-meta a { color: rgba(255,255,255,0.85); text-decoration: underline; text-underline-offset: 3px; }
+.article-meta a:hover { color: #fff; }
 .article-layout { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 64px; align-items: start; max-width: 1100px; }
 .article-body { margin: 0; }
 .article-body > p:first-child { font-size: 18px; color: var(--navy); }
